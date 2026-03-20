@@ -1,0 +1,11 @@
+C:\Users\Kevin\source\repos\win96\win96\bin\Release\win96.exe.config
+C:\Users\Kevin\source\repos\win96\win96\bin\Release\win96.exe
+C:\Users\Kevin\source\repos\win96\win96\bin\Release\win96.pdb
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.csproj.AssemblyReference.cache
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.Form1.resources
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.Properties.Resources.resources
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.csproj.GenerateResource.cache
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.exe
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.pdb
+C:\Users\Kevin\source\repos\win96\win96\obj\Release\win96.win.resources
